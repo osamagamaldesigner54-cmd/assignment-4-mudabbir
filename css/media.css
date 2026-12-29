@@ -1,0 +1,77 @@
+@media (max-width: 1279px) {
+  .sidebar {
+    width: 64px;
+    padding: 24px 8px;
+  }
+  .brand-text {
+    display: none;
+  }
+  .nav-links span {
+    display: none;
+  }
+  .quick-actions h3 {
+    display: none;
+  }
+  .quick-actions a span {
+    display: none;
+  }
+  .quick-actions a .qa-icon {
+    display: flex;
+  }
+  .brand {
+    justify-content: center;
+  }
+  .nav-links a {
+    justify-content: center;
+    padding: 10px 0;
+  }
+  .quick-actions a {
+    justify-content: center;
+    padding: 10px 0;
+  }
+  .main {
+    margin-right: 64px;
+    padding: 24px;
+  }
+  .dashboard {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "activity chart"
+      "trans trans"
+      "bills budget"
+      "account payment";
+  }
+}
+
+@media (max-width: 767px) {
+  .sidebar {
+    display: none;
+  }
+  .main {
+    margin-right: 0;
+    padding: 16px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .stats {
+    grid-template-columns: 1fr;
+  }
+  .dashboard {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "activity"
+      "trans"
+      "bills"
+      "budget"
+      "chart"
+      "account"
+      "payment";
+  }
+}
